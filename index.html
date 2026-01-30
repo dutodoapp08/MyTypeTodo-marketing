@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyTypeTodo — MBTI-tailored To-do App</title>
+  <meta name="description" content="MyTypeTodo is a to-do app tailored to your MBTI. A personalized workflow that fits your personality." />
+  <style>
+    :root { --fg:#0f172a; --muted:#475569; --bg:#ffffff; --card:#f8fafc; --border:#e2e8f0; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+      color:var(--fg); background:var(--bg); }
+    a { color:inherit; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 24px; }
+    .hero { padding: 28px 0 12px; display:grid; gap:18px; }
+    .badge { display:inline-block; padding:6px 10px; border:1px solid var(--border); border-radius:999px; background:var(--card); font-size:12px; color:var(--muted); }
+    h1 { margin: 8px 0 0; font-size: 34px; line-height: 1.15; }
+    .sub { margin: 10px 0 0; font-size: 16px; color:var(--muted); line-height: 1.6; }
+    .ctaRow { display:flex; flex-wrap:wrap; gap:10px; margin-top: 12px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding: 12px 14px; border-radius:12px; border:1px solid var(--border); background:var(--card); text-decoration:none; font-weight:600; }
+    .btn.primary { background: var(--fg); color: #fff; border-color: var(--fg); }
+    .grid { display:grid; grid-template-columns: repeat(12, 1fr); gap: 14px; margin-top: 22px; }
+    .card { grid-column: span 12; border:1px solid var(--border); border-radius:16px; background: #fff; overflow:hidden; }
+    .card .inner { padding: 16px; }
+    .card h2 { margin:0; font-size: 18px; }
+    .card p { margin:8px 0 0; color:var(--muted); line-height: 1.6; }
+    .shots { display:grid; grid-template-columns: repeat(2, 1fr); gap: 12px; padding: 16px; background: var(--card); border-top: 1px solid var(--border); }
+    .shot { border:1px solid var(--border); border-radius:14px; background:#fff; overflow:hidden; }
+    .shot img { width:100%; height:auto; display:block; }
+    .cap { padding: 10px 12px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--border); }
+    .twoCol { grid-column: span 12; display:grid; gap:14px; }
+    .cols { display:grid; gap:14px; grid-template-columns: 1fr; }
+    footer { margin-top: 28px; padding-top: 18px; border-top:1px solid var(--border); color:var(--muted); font-size: 13px; display:flex; gap:12px; flex-wrap:wrap; justify-content:space-between; }
+    @media (min-width: 860px) {
+      .hero { grid-template-columns: 1.2fr 0.8fr; align-items:center; }
+      .shots { grid-template-columns: repeat(3, 1fr); }
+      .twoCol { grid-column: span 12; }
+      .cols { grid-template-columns: 1fr 1fr; }
+      h1 { font-size: 40px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <span class="badge">MBTI × To-do / Habit</span>
+        <h1>MyTypeTodo</h1>
+        <p class="sub">
+          <strong>To-do app tailored to your MBTI.</strong><br/>
+          性格タイプに合わせて、タスクの入れ方・続け方・振り返りまで最適化。
+          “自分に合うやり方”で自然に続くToDo体験を目指します。
+        </p>
+        <div class="ctaRow">
+          <!-- App Store URLが確定したら差し替え -->
+          <a class="btn primary" href="#" aria-label="Open on the App Store">App Storeで見る</a>
+          <a class="btn" href="https://dutodoapp08.github.io/MyTypeTodo-support/">サポート</a>
+          <a class="btn" href="https://dutodoapp08.github.io/MyTypeTodo-legal/">利用規約 / プライバシー</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="inner">
+          <h2>アプリの流れ</h2>
+          <p>MBTIを選ぶ → テスト → 結果 → まず1タスク → 振り返り。</p>
+        </div>
+        <div class="shots">
+          <div class="shot">
+            <img src="assets/1_1_choose_mbti.png" alt="Choose MBTI screen" />
+            <div class="cap">1) MBTIを選択</div>
+          </div>
+          <div class="shot">
+            <img src="assets/2_mbti_test_result.png" alt="MBTI test result screen" />
+            <div class="cap">2) 結果がすぐ分かる</div>
+          </div>
+          <div class="shot">
+            <img src="assets/4_added_one_task.png" alt="Added one task screen" />
+            <div class="cap">3) まず1つ追加</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="grid">
+      <div class="card twoCol">
+        <div class="inner">
+          <h2>“同じToDo”が合わない人へ</h2>
+          <p>
+            やる気の出し方、計画の立て方、継続のコツは人によって違います。
+            MyTypeTodoはMBTIのタイプごとに、タスク管理の体験を少しずつ変えていきます。
+          </p>
+        </div>
+        <div class="inner cols">
+          <div class="card" style="border-radius:14px;">
+            <div class="inner">
+              <h2>シンプルに始める</h2>
+              <p>タスクが無い状態でも迷わない導線。まず“1つ”から。</p>
+            </div>
+            <div class="shots" style="grid-template-columns:1fr;">
+              <div class="shot">
+                <img src="assets/3_no_task.png" alt="No task screen" />
+                <div class="cap">タスクがない時の画面</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="border-radius:14px;">
+            <div class="inner">
+              <h2>振り返りで定着</h2>
+              <p>週次の小さなふりかえりで、続け方を微調整。</p>
+            </div>
+            <div class="shots" style="grid-template-columns:1fr;">
+              <div class="shot">
+                <img src="assets/5_hurikaeri.png" alt="Review screen" />
+                <div class="cap">ふりかえり</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2026 MyTypeTodo</div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="https://dutodoapp08.github.io/MyTypeTodo-support/">Support</a>
+        <a href="https://dutodoapp08.github.io/MyTypeTodo-legal/">Legal</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
